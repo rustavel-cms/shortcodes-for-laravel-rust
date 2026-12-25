@@ -5,6 +5,7 @@ edition = "2024"
 rust-version = "1.99"
 description = "Shortcodes for Laravel for Rust: let editors place galleries, forms and other blocks in CMS content with tags like [gallery id=\"3\"]."
 license = "MIT"
+repository = "https://github.com/rustavel-cms/shortcodes-for-laravel-rust"
 readme = "README.md"
 keywords = ["laravel", "shortcode", "cms", "content", "minijinja"]
 categories = ["template-engine", "web-programming"]
