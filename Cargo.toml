@@ -1,0 +1,24 @@
+[package]
+name = "shortcodes-for-laravel-rust"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Shortcodes for Laravel for Rust: let editors place galleries, forms and other blocks in CMS content with tags like [gallery id=\"3\"]."
+license = "MIT"
+readme = "README.md"
+keywords = ["laravel", "shortcode", "cms", "content", "minijinja"]
+categories = ["template-engine", "web-programming"]
+
+[lib]
+name = "shortcodes"
+
+[features]
+default = ["minijinja"]
+# The `shortcodes` template filter.
+minijinja = ["laravel-rust/minijinja"]
+
+[dependencies]
+laravel-rust = { version = "0.5", default-features = false }
+
+[dev-dependencies]
+laravel-rust = { version = "0.5", default-features = false, features = ["minijinja"] }
