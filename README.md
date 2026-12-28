@@ -81,7 +81,7 @@ Inject the list into a handler with `Inject<Shortcodes>`. Without the template f
 
 ## Versions
 
-Works with `laravel-rust` 0.5 and Rust 1.99 or newer.
+Works with `laravel-rust` 0.7 and Rust 1.99 or newer.
 
 ## License
 
